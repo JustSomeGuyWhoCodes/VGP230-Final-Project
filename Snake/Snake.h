@@ -12,7 +12,7 @@ class Snake
 {
 public:
 
-#define TILE_SIZE 150
+#define TILE_SIZE 100
 #define HOTZONE_COUNT 2
 #define HOTZONE_RADIUS 3
 #define UI_HEIGHT 60
